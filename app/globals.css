@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Themeable Colors - Updated to Honey/Honeybee Theme */
+    --background: 28 15% 4%; /* #07080f - brand dark color */
+    --foreground: 45 96% 89%; /* Light honey color for text */
+
+    --muted: 45 8% 15%; /* Dark honey muted */
+    --muted-foreground: 45 96% 89% / 0.7; /* Light honey with opacity */
+    --muted-foreground-light: 45 96% 89% / 0.5;
+    --muted-foreground-dark: 45 96% 89% / 0.6;
+
+    --card: 45 96% 98% / 0.01;
+    --card-foreground: 45 96% 89%;
+
+    --popover: 28 15% 4%;
+    --popover-foreground: 45 96% 89%;
+
+    /* Primary Accent Colors - Updated to Yellow/Honey Shades */
+    --primary: 45 96% 64%; /* #FAC61D - brand yellow */
+    --primary-foreground: 28 15% 4%; /* Dark for contrast */
+    --primary-dark: 45 100% 50%; /* Darker honey */
+    --primary-light: 45 48% 87%; /* Light honey shade */
+
+    /* Secondary Accent Colors - Updated to Complement Honey Theme */
+    --secondary: 45 96% 89%;
+    --secondary-foreground: 28 15% 8%;
+
+    --accent: 45 8% 25%;
+    --accent-foreground: 45 8% 96%;
+
+    --border: 45 96% 100% / 0.08;
+    --border-light: 28 15% 6% / 0.1;
+    --border-dark: 28 15% 6% / 0.05;
+
+    --ring: 45 96% 64%;
+
+    --radius: 0.5rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
